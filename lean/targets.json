@@ -9,5 +9,35 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261210-202351-0B67-ZeitlinAveragedRicciCurvatureHarmonicLimit",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Fix an integer $\\ell\\ge 2$. For integers $N>\\ell$, let $\\widetilde r_\\ell(N)$ be the averaged Ricci curvature of the Zeitlin metric on $\\mathrm{SU}(N)$ in the eigenspace $V_\\ell$, as defined below. Prove that $\\widetilde r_\\ell(N)<0$ for all sufficiently large $N$ and that\n\n$$\\lim_{N\\to\\infty}\\widetilde r_\\ell(N)=-\\frac{H_\\ell-1}{2},$$\n\nwhere $H_\\ell$ is the $\\ell$th harmonic number.",
+          "title": "Lichtenfelz–Modin–Preston Conjecture 2 on averaged Zeitlin Ricci curvature",
+          "value": "Identifies the asymptotic size and eventual sign of the averaged Ricci curvature for every fixed higher mode in the Zeitlin approximation to spherical hydrodynamics."
+        },
+        "zh": {
+          "statement": "固定整数 $\\ell\\ge 2$。对整数 $N>\\ell$，设 $\\widetilde r_\\ell(N)$ 为 $\\mathrm{SU}(N)$ 上 Zeitlin 度量在特征子空间 $V_\\ell$ 上的平均 Ricci 曲率，定义见下。证明对所有充分大的 $N$ 都有 $\\widetilde r_\\ell(N)<0$，且\n\n$$\\lim_{N\\to\\infty}\\widetilde r_\\ell(N)=-\\frac{H_\\ell-1}{2},$$\n\n其中 $H_\\ell$ 为第 $\\ell$ 个调和数。",
+          "title": "Lichtenfelz–Modin–Preston 关于 Zeitlin 平均 Ricci 曲率的猜想 2",
+          "value": "确定球面流体动力学的 Zeitlin 近似中每个固定高阶模态的平均 Ricci 曲率极限，以及维数充分大时曲率的符号。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Leandro Lichtenfelz",
+          "Klas Modin",
+          "Stephen C. Preston"
+        ],
+        "locator": "arXiv:2508.09833v1, 13 August 2025. Section 2.2, page 8, Conjecture 2, equation (2.16). See also the Zeitlin metric in (2.3), the curvature terms in (2.4), and the normalization in (2.15).",
+        "path": "README.md",
+        "prior_credit": "Lichtenfelz, Modin, and Preston posed Conjecture 2, derived the curvature formula in Theorem 1, and evaluated its negative contribution in Theorem 3 conditional on Conjecture 1. The Trureturing contributors proved the four Wigner six-j identities of Conjecture 1 in SumRules and proved both the limit and eventual negativity in RicciLimit, using the exact normalized negative contribution and the vanishing normalized positive contribution.",
+        "revision": "12ee66fe58b9832a3bd3959f53c467505e1048ec",
+        "sha256": "c42a55881f237dd9f6c33b252f7085fcbd15d6af2c7d91ef977fe47a9a794287"
+      },
+      "state": "preparing",
+      "target_digest": "c9d9f1d014797e00417710c9d8994d5a01bad87849f56062118931d3699aff0e"
+    }
+  }
 }
