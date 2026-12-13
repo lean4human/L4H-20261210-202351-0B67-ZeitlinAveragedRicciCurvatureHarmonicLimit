@@ -24,6 +24,30 @@
           "value": "确定球面流体动力学的 Zeitlin 近似中每个固定高阶模态的平均 Ricci 曲率极限，以及维数充分大时曲率的符号。"
         }
       },
+      "review": {
+        "boundary_cases": "Mode two is included and mode one is outside the conjecture. The extension to all natural dimensions leaves a fixed mode tail unchanged, and the threshold may be taken above that mode.",
+        "correspondence": {
+          "conclusion": "The average tends to the negative of half the difference between the harmonic number of the mode and one, and it is strictly negative for all sufficiently large dimensions.",
+          "correspondence": "The Lean target uses shifted natural ranges for both indices, the same odd parity mask, doubled spin labels for the Racah formula, and the same positive and negative weights and normalization.",
+          "definitions": "Theorem One gives the scalar curvature and both finite sums of squared Wigner symbols. The paper then divides the scalar by the dimension of the special unitary group.",
+          "hypotheses": "The mode is a fixed integer larger than one. The dimension ranges through the integers larger than the mode, which are a tail of the natural numbers.",
+          "reviewer": "site-review-O8ibNU2LrxJZ0hGGRbw2lDm_wBMgRZequNQSwQ4U8eU",
+          "scope": "The target is the complete second conjecture about the Zeitlin metric on the special unitary group. The literature records the first conjecture as a separate result and records subsequent formal proof credit separately.",
+          "source_statement": "Conjecture Two in Section Two subsection Two on page eight of the first arXiv version by Lichtenfelz, Modin, and Preston gives the exact harmonic limit and the eventual strict sign."
+        },
+        "dependencies": "The source gives the curvature scalar in Theorem One and its dimension normalization in Section Two. The Lean target uses Mathlib harmonic numbers and a finite evaluation of the Racah formula.",
+        "domains": "Modes and dimensions are natural numbers. The geometric interpretation uses dimensions strictly larger than the mode, and the curvature and its limit are real numbers.",
+        "evidence": {
+          "audit_sha256": "e686027ec1d257e789243c16fb51b919af3ac96b56643c2ba9c943ea268aedca",
+          "owner_pull_request": 1,
+          "proposal_sha256": "0fdb23f831a8c08eb7e6a67cbd267f4f4538ac1d656833fabde73846781aeace"
+        },
+        "nonvacuity": "For any mode at least two there are arbitrarily large dimensions above it. In that range the group dimension and all required Casimir denominators are positive.",
+        "preparer": "site-publication-12ee66fe58b9832a3bd3959f53c467505e1048ec",
+        "reviewer": "site-review-O8ibNU2LrxJZ0hGGRbw2lDm_wBMgRZequNQSwQ4U8eU",
+        "source_sha256": "c42a55881f237dd9f6c33b252f7085fcbd15d6af2c7d91ef977fe47a9a794287",
+        "target_digest": "c9d9f1d014797e00417710c9d8994d5a01bad87849f56062118931d3699aff0e"
+      },
       "source": {
         "authors": [
           "Leandro Lichtenfelz",
@@ -36,7 +60,7 @@
         "revision": "12ee66fe58b9832a3bd3959f53c467505e1048ec",
         "sha256": "c42a55881f237dd9f6c33b252f7085fcbd15d6af2c7d91ef977fe47a9a794287"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "c9d9f1d014797e00417710c9d8994d5a01bad87849f56062118931d3699aff0e"
     }
   }

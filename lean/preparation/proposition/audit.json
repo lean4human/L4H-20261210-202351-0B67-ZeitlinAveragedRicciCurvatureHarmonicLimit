@@ -1,0 +1,121 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Mode two is included. Mode one has separate positive curvature in Corollary One of the source.",
+      "clause": "fixed_mode_and_dimension",
+      "conclusion": "The limit and the eventual strict sign concern this same fixed mode as dimension varies.",
+      "definitions": "The eigenspace is identified by the quantized Laplacian and the curvature coefficient is the scalar of Theorem One.",
+      "dependencies": "The eigenspace decomposition and block scalar come from Section Two subsection One, equation One in that section and Theorem One.",
+      "hypotheses": "Mode at least two expresses the source integer condition. Dimensions above the mode form a tail of the naturals.",
+      "nonvacuity": "For each mode there are arbitrarily large dimensions with that eigenspace, including the mode plus one.",
+      "quantifiers": "A universal natural mode is chosen before the conjunction and before the threshold for dimension.",
+      "scope_and_credit": "The three original authors formulate Conjecture Two for the special unitary group with its Zeitlin metric.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "All denominator factors and the square root of the group dimension are strictly positive over the geometric domain.",
+      "clause": "casimir_and_quantization",
+      "conclusion": "The same scale and Casimir factors appear in the two terms of the source curvature computation.",
+      "definitions": "The positive Casimir is the index times its successor. The quantum parameter is twice the reciprocal square root of the group dimension.",
+      "dependencies": "These factors are defined beside the curvature formula on page five. Harmonic numbers in the same manuscript sentence enter the limit clause.",
+      "hypotheses": "The dimension exceeds a mode at least two, and all the Casimir indices in denominators start at one.",
+      "nonvacuity": "At the first legal dimension for mode two the group dimension is eight and the scale is well defined.",
+      "quantifiers": "The quantization scale varies with dimension and the Casimir factor is evaluated at each occurrence of a mode or summation index.",
+      "scope_and_credit": "The source fixes these parameters for the Zeitlin metric and its scaled bracket.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The factorial offsets stay nonnegative on their summation interval. The definition gives zero for inadmissible labels.",
+      "clause": "wigner_six_j",
+      "conclusion": "The four triangle coefficients and alternating factorial sum give the standard symbol appearing squared in both terms of the paper.",
+      "definitions": "The upper row holds the mode and the two indices. Each of the three lower entries is the dimension parameter minus one, divided by two.",
+      "dependencies": "The source uses standard Wigner symbols in the fourth and sixth equations of Section Two. The factorial form is the Racah formula.",
+      "hypotheses": "The Racah formula represents twice each spin by a natural number and tests triangle conditions and integral triangle sums.",
+      "nonvacuity": "At geometric dimensions the lower labels represent actual integer or half integer spins, with no rounding of half integer values.",
+      "quantifiers": "For every admissible geometric dimension and each ordered summand pair, use one Wigner symbol with six arguments.",
+      "scope_and_credit": "The manuscript names the standard Wigner symbol used by the original authors and the Lean definition supplies its finite evaluation.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The diagonal is included when the parity test allows it. The negative summand then vanishes because the two Casimirs agree.",
+      "clause": "ordered_odd_indices_and_weight",
+      "conclusion": "The common weight uses both odd multiplicities, two Casimir factors in the denominator, and the squared Wigner symbol.",
+      "definitions": "Adding one to each index of the Lean ranges produces the positive indices in the manuscript and its common weight.",
+      "dependencies": "The source fourth equation in Section Two supplies the index support, parity and both summand weights.",
+      "hypotheses": "Each index lies between one and dimension minus one inclusive. The sum of both indices and the fixed mode is odd.",
+      "nonvacuity": "The ranges are nonempty for every admissible dimension. Mode two with indices one and two is an admissible parity example at dimension three.",
+      "quantifiers": "Both indices vary independently across all ordered pairs. The fixed mode enters the odd parity test for every summand.",
+      "scope_and_credit": "The manuscript common weight factors both source summands and leaves the pair orientation and count intact.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Even parity contributes zero. An admissible diagonal pair still uses the positive formula.",
+      "clause": "positive_contribution",
+      "conclusion": "The definition agrees with the positive contribution in the fourth equation of Section Two before dimensional normalization.",
+      "definitions": "The outer factor is the dimension parameter divided by the squared quantum parameter. The positive weight is the mode Casimir times the common weight.",
+      "dependencies": "The result uses the quantization scale, the Casimir factors and the squared Wigner symbol defined in the manuscript.",
+      "hypotheses": "The quantization parameter and both denominator Casimirs are positive on the domain of the curvature formula.",
+      "nonvacuity": "At dimension three with mode two the summation includes the pair with indices one and two and its transpose.",
+      "quantifiers": "For every fixed mode and admissible dimension the positive contribution is the sum over all pairs passing the parity test.",
+      "scope_and_credit": "This is a curvature term derived in Theorem One. A uniform bound for its average is distinct from the harmonic limit asked on page eight.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A diagonal pair contributes zero, and swapping the pair preserves the squared difference and the parity test.",
+      "clause": "negative_contribution",
+      "conclusion": "The outer factor is the source dimension over the square of the quantum parameter. This nonnegative contribution is subtracted in the average.",
+      "definitions": "The negative weight is the square of the difference of the two index Casimirs divided by the mode Casimir, times the common weight.",
+      "dependencies": "The fourth equation in Section Two gives the summand. Theorem Three evaluates its average under Conjecture One.",
+      "hypotheses": "All three denominator Casimirs are strictly positive because the index bounds start at one and the mode starts at two.",
+      "nonvacuity": "The allowed pair of indices one and two at mode two gives a nonzero Casimir difference, so the definition allows a genuine negative contribution.",
+      "quantifiers": "For each fixed mode and admissible dimension the negative contribution sums over the same ordered pairs as the positive term.",
+      "scope_and_credit": "The source authors derive the negative contribution. The frozen statement gives its explicit definition and requires the limit of the total.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At the smallest admissible dimension the divisor is eight, so the geometric domain has no singular normalization.",
+      "clause": "dimension_normalization",
+      "conclusion": "Positive less negative is taken before division. The result is the averaged scalar of the fifteenth equation of Section Two.",
+      "definitions": "The divisor is the dimension of the special unitary group. Lean casts the dimension parameter to the reals and uses its square minus one.",
+      "dependencies": "Theorem One gives the scalar difference, and the normalization formula on page six specifies division by the group dimension.",
+      "hypotheses": "All dimensions in the stated geometric domain are at least three and give a strictly positive divisor.",
+      "nonvacuity": "The mode and dimension can be chosen within the allowed range, and all sufficiently large dimensions qualify for each fixed mode.",
+      "quantifiers": "For every allowed mode and dimension the same divisor normalizes the difference of the two curvature contributions.",
+      "scope_and_credit": "The normalization is due to the source authors and the same averaged quantity is used in both claims of the conjecture.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For mode two the formula yields negative one quarter. This checks the sign, grouping and harmonic index at the first included mode.",
+      "clause": "exact_harmonic_limit",
+      "conclusion": "The exact limiting value is the negative of half of the difference between the harmonic number and one.",
+      "definitions": "The harmonic number is the sum of reciprocals from one to the fixed mode. Lean casts the rational harmonic number to the reals.",
+      "dependencies": "The limit is the sixteenth equation in Section Two on page eight and uses the dimension normalization on page six.",
+      "hypotheses": "The geometric domain omits only finitely many dimensions for a fixed mode. Those values do not affect convergence at infinity.",
+      "nonvacuity": "The natural dimension tail is unbounded and the limit is a specified finite real value for every included mode.",
+      "quantifiers": "For each arbitrary mode at least two the limit is along the natural dimension variable with that mode held fixed.",
+      "scope_and_credit": "This is the stated value in the original Conjecture Two. The Trureturing contributors proved it subsequently together with the strict sign.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The conclusion applies on a tail, allowing positive curvature at small dimensions and allowing the threshold to vary with the mode.",
+      "clause": "eventual_strict_negativity",
+      "conclusion": "The last conjunct requires strictly negative curvature for every dimension from the threshold onward.",
+      "definitions": "Strict negativity refers to the averaged curvature obtained by subtracting the negative contribution and dividing by the group dimension.",
+      "dependencies": "The exact limit is strictly negative because the harmonic number at mode two already exceeds one. The target explicitly includes the eventual sign.",
+      "hypotheses": "The fixed mode is at least two. Any witness threshold can be increased to the mode plus one to enforce the geometric domain.",
+      "nonvacuity": "Every finite threshold leaves infinitely many natural dimensions in the domain of the same fixed mode.",
+      "quantifiers": "For each mode there is a threshold that may depend on that mode, followed by a universal quantifier over all dimensions from that threshold.",
+      "scope_and_credit": "This is the sign clause from the original Conjecture Two. Its direction and position under the mode quantifier are preserved.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "0fdb23f831a8c08eb7e6a67cbd267f4f4538ac1d656833fabde73846781aeace",
+  "repository": "lean4human/L4H-20261210-202351-0B67-ZeitlinAveragedRicciCurvatureHarmonicLimit",
+  "reviewer_operation": "site-review-O8ibNU2LrxJZ0hGGRbw2lDm_wBMgRZequNQSwQ4U8eU",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "I checked the complete statement of Conjecture Two on page eight against the source definitions on pages four through six, the two decoded language versions, and the frozen Lean target. For every fixed mode the target retains both the exact harmonic value and the strict eventual sign. The shifted finite sums, parity, doubled spin inputs, both curvature weights and dimension normalization agree with the displayed source definitions. The geometric restriction on dimension removes a finite initial segment for each mode. The original conjecture and the later proof have separate attribution.",
+  "source_digest": "c42a55881f237dd9f6c33b252f7085fcbd15d6af2c7d91ef977fe47a9a794287",
+  "target_id": "proposition"
+}
